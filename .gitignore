@@ -1,0 +1,6 @@
+# Dossiers et fichiers générés
+store/
+.env
+*.pyc
+__pycache__/
+.venv/
